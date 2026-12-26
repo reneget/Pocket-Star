@@ -357,20 +357,6 @@ pocket-star/
 
 ---
 
-## 📊 Project Stats
-
-```mermaid
-pie title Code Distribution by Package
-    "VPN Engine (AmneziaWG)" : 30
-    "CLI Commands" : 25
-    "Crypto (AES-256-GCM)" : 15
-    "Module System" : 15
-    "Docker / Scripts" : 10
-    "Tests" : 5
-```
-
----
-
 ## 📖 Documentation
 
 - [README.ru.md](./README.ru.md) — Russian version of this document
